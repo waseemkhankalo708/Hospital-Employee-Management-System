@@ -76,3 +76,7 @@ HospitalEMS-Project/
 
 - Passwords are stored as salted PBKDF2 hashes (SHA-256, 100,000 iterations), not as plain text.
 - The default admin password is public in this repository. Change it on first login, and do not use the app with real staff data until you do.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
